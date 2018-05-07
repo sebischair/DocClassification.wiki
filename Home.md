@@ -22,3 +22,11 @@ This is the documentation for **developers** working with document classificatio
 1. Select the pipeline
 1. Input the text in the text area
 1. Click on **Classify documents** button
+
+It is also possible to send a request to the API endpoint directly: 
+* Method: POST
+* Endpoint: localhost:9000/pipeline/predict
+* Body: 
+```json
+{ "pipelineName": "Decision detection", "textToClassify": "input text" } Response: { "status": "OK", "result": "label" }
+```
